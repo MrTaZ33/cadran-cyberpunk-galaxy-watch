@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+res/raw/watchface.xml linguist-generated

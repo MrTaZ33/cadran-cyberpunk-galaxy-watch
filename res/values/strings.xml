@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cadran Cyberpunk</string>
+    <string name="theme_label">Couleur</string>
+    <string name="theme_yellow">Jaune Cyberpunk</string>
+    <string name="theme_red">Rouge Arasaka</string>
+    <string name="theme_cyan">Cyan Netrunner</string>
+    <string name="theme_green">Vert Militech</string>
+    <string name="slot_gauge_left">Arc gauche (batterie)</string>
+    <string name="slot_gauge_right">Arc droit (pas)</string>
+    <string name="slot_dial">Cadran gradué (météo)</string>
+    <string name="slot_pulse">Tracé (cardio)</string>
+</resources>

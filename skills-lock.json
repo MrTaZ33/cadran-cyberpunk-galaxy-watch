@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "android-adb": {
+      "commit": "a2f2c13619bd43cf8fca5319273725c156507840",
+      "computedHash": "917dcfd9f5202d30aceb1ce997660c83345254567c75282646b802ea634e4d8c",
+      "skillPath": "android-adb/SKILL.md",
+      "source": "httprunner/skills",
+      "sourceType": "github"
+    },
+    "cyberpunk-hud-ui": {
+      "commit": "253c44e18b8a84c3320de07ddd6fbad1544819af",
+      "computedHash": "f6f0ea88b50c71abf4be4d6b4c7ef64a3beeae6d56fdd9ca50dcb0c89848d73b",
+      "skillPath": "skills/17-cyberpunk-hud-ui/SKILL.md",
+      "source": "umutc6230/ui-design-skills-pack",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

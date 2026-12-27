@@ -1,0 +1,20 @@
+# Généré par build.py
+/build/
+__pycache__/
+
+# Clé de signature : ne jamais publier
+*.keystore
+*.jks
+
+# Capture de la montre : contient des données de santé
+/maquettes/capture-montre.png
+
+# Skills tiers, à restaurer avec : npx skills install
+/.claude/
+/.agents/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
