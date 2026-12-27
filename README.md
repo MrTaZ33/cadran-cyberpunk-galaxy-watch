@@ -50,8 +50,10 @@ Ne pas modifier `res/raw/watchface.xml` à la main, il est généré.
 
 `debug.keystore` est créée à la première compilation et n'est pas dans le dépôt. En garder une copie : sans elle, il faut désinstaller le cadran avant chaque mise à jour.
 
-## Crédits
+## Licence et crédits
 
-Polices : Chakra Petch et Rajdhani, licence OFL (`licenses/`).
+Code et images du cadran : licence [MIT](LICENSE).
+
+Polices : Chakra Petch et Rajdhani, licence OFL (`licenses/`), non couvertes par la licence MIT.
 
 Projet de fan non officiel, sans lien avec CD PROJEKT RED. Cyberpunk 2077 et les noms de son univers appartiennent à leurs propriétaires. Aucune ressource du jeu n'est incluse.
