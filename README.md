@@ -10,6 +10,12 @@ Cadran Wear OS de style HUD cyberpunk, au format [Watch Face Format](https://dev
 
 Testé sur une Galaxy Watch6 Classic 47 mm (Android 16).
 
+## Couleurs
+
+![Le cadran en jaune Cyberpunk, rouge Arasaka, cyan Netrunner et vert Militech](maquettes/couleurs.png)
+
+Rendus générés depuis le fichier du cadran, avec des données d'exemple. Pour changer de couleur : appui long sur le cadran, puis « Personnaliser ».
+
 ## Télécharger
 
 L'APK prêt à installer est dans la [dernière release](https://github.com/MrTaZ33/cadran-cyberpunk-galaxy-watch/releases/latest). Suivre ensuite « Tester sur la montre » plus bas, avec le chemin du fichier téléchargé à l'étape 7.
