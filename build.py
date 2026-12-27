@@ -306,11 +306,18 @@ def previews():
         f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="rajdhani_bold" font-size="28" fill="#fff">{title}</text>'
         f'<text x="{x}" y="{y + 26}" text-anchor="{anchor}" font-family="rajdhani_bold" font-size="21" fill="#b4b7c2">{sub}</text>')
     small = "".join(face(i, 1010, 30 + (i - 1) * 222, .44) for i in (1, 2, 3))
-    shot("apercu-emplacements", 1240, 700, face(0, 275, 125, 1) + small
+    png_path = shot("apercu-emplacements", 1240, 700, face(0, 275, 125, 1) + small
          + note(250, 110, "end", "1. Batterie", "arc segmenté", 262, 110, 335, 185)
          + note(735, 95, "start", "2. Pas", "arc d'objectif", 725, 95, 660, 180)
          + note(250, 520, "end", "3. Météo", "cadran gradué", 262, 510, 362, 485)
          + note(750, 590, "start", "4. Cardio", "chiffre et tracé", 742, 580, 645, 515))
+    (ROOT / "maquettes/apercu.png").write_bytes(png_path.read_bytes())
+    names = {e.get("name"): e.text for e in ET.parse(RES / "values/strings.xml").getroot()}
+    grid = "".join(face(i, 40 + i % 2 * 530, 30 + i // 2 * 560, 1)
+                   + f'<text x="{265 + i % 2 * 530}" y="{535 + i // 2 * 560}" text-anchor="middle" font-family="rajdhani_bold" '
+                     f'font-size="36" fill="#fff">{names["theme_" + t[0]]}</text>' for i, t in enumerate(THEMES))
+    png_path = shot("couleurs", 1060, 560 * ((len(THEMES) + 1) // 2), grid)
+    (ROOT / "maquettes/couleurs.png").write_bytes(png_path.read_bytes())
 
 
 # ---------- Compilation ----------

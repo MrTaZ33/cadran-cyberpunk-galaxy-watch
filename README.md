@@ -55,7 +55,7 @@ Désactiver le débogage sans fil après les tests : il consomme de la batterie 
 
 ## Modifier
 
-Tout est dans `build.py`. `python build.py` régénère le cadran, l'aperçu et l'APK.
+Tout est dans `build.py`. `python build.py` régénère le cadran, l'APK et les images de ce README (`maquettes/apercu.png` et `maquettes/couleurs.png`).
 Ne pas modifier `res/raw/watchface.xml` à la main, il est généré.
 
 `debug.keystore` est créée à la première compilation et n'est pas dans le dépôt. En garder une copie : sans elle, il faut désinstaller le cadran avant chaque mise à jour.
